@@ -1,0 +1,2 @@
+# openWeatherMapActivity
+Group activity
